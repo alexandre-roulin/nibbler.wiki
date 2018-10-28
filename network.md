@@ -1,0 +1,1 @@
+http://vidalc.chez.com/lf/socket.html#whatis
